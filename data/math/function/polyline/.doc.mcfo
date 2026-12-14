@@ -1,0 +1,6 @@
+#math:polyline/doc.mcfo
+
+# polyline临时对象
+_this:{
+	points:[storage math:io points,ListVoid]
+}

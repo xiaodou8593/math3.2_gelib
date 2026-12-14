@@ -1,0 +1,7 @@
+{
+	"type":"length",
+	"inputs":[
+		"math:ellipse/_calc_sx",
+		"math:ellipse/_calc_sz"
+	]
+}

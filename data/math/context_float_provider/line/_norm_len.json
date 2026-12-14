@@ -1,0 +1,39 @@
+{
+	"type":"length",
+	"inputs":[
+
+			{
+				"type":"from_int",
+				"input":{
+					"type":"score",
+					"target":{
+						"type":"fixed",
+						"name":"line_dx"
+					},
+					"score":"int"
+				}
+			},
+			{
+				"type":"from_int",
+				"input":{
+					"type":"score",
+					"target":{
+						"type":"fixed",
+						"name":"line_dy"
+					},
+					"score":"int"
+				}
+			},
+			{
+				"type":"from_int",
+				"input":{
+					"type":"score",
+					"target":{
+						"type":"fixed",
+						"name":"line_dz"
+					},
+					"score":"int"
+				}
+			}
+	]
+}

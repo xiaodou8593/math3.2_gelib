@@ -1,0 +1,12 @@
+#math:line/render_by_block/1_1_1/loop_z
+# math:line/render_by_block/1_1_1/init调用
+
+execute if score sstemp_lz int > sstemp_max int run return fail
+
+scoreboard players operation sstemp_lz int += sstemp_dz int
+
+function math:render_run with storage math:io {}
+
+execute if score sstemp_lz int < sstemp_lx int if score sstemp_lz int < sstemp_ly int positioned ~ ~ ~1 run return run function math:line/render_by_block/1_1_1/loop_z
+execute if score sstemp_lx int < sstemp_ly int positioned ~1 ~ ~ run return run function math:line/render_by_block/1_1_1/loop_x
+execute positioned ~ ~1 ~ run function math:line/render_by_block/1_1_1/loop_y
